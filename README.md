@@ -6,7 +6,11 @@
 
 ## Adding papers and talks
 
-Publications and presentations live in `data/publications.yml` and `data/presentations.yml`.
-Add an entry there, then run `python3 generate.py` (needs `pip install pyyaml`) to regenerate
-`resume/publications.tex` and `resume/presentations.tex`. The GitHub Action runs this automatically
-before building the PDF. Do not edit the two generated `.tex` files by hand.
+Publications are read from the group website's
+[`_data/publications.yml`](https://github.com/scams-research/scams-research.github.io/blob/main/_data/publications.yml),
+so add new papers there. Presentations live in `data/presentations.yml` in this repository.
+
+Run `python3 generate.py` (needs `pip install pyyaml`) to regenerate `resume/publications.tex` and
+`resume/presentations.tex`; pass a path (`python3 generate.py ../scams-research.github.io/_data/publications.yml`)
+to use a local copy instead of the version on GitHub. The GitHub Action runs this automatically before
+building the PDF. Do not edit the two generated `.tex` files by hand.
