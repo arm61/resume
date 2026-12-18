@@ -1,0 +1,164 @@
+# Presentations, rendered into resume/presentations.tex by generate.py.
+# Two lists: invited and contributed; each sorted newest first by date.
+# Fields: title, event, location, date (YYYY-MM-DD)  -- required
+#         note (shown bold after the event, e.g. Keynote Speaker), url  -- optional
+invited:
+- title: 'Methods Matter: A Case for Careful Analysis of Molecular Simulation'
+  event: CCP5 Summer School 2026
+  location: NEWCASTLE, GB
+  date: '2026-07-27'
+- title: Bayesian Model Selection Provides a Robust Tool for Experimental Analysis
+  event: Machine Learning for Experimental Materials Data
+  location: LONDON, GB
+  date: '2026-04-02'
+- title: 'A Case for Good Simulation To Complement Neutron Scattering: A p-QENS Example'
+  event: Neutron Scattering Group Early Career Meeting
+  location: BRISTOL, GB
+  date: '2026-01-16'
+- title: Accurate Diffusion Estimation From Simulation and the Impacts on Temperature Dependent Modelling
+  event: University of Bristol, School of Mathematics, Fluids and Materials Seminar
+  location: BRISTOL, GB
+  date: '2026-01-15'
+- title: Accurate Estimation of Self- and Collective-Motion from Molecular Dynamics Simulation
+  event: PAQMAN
+  location: STAVANGER, NO
+  date: '2025-06-03'
+- title: Accurate Diffusion Estimation From Simulation and the Impacts on Temperature Dependent Modelling
+  event: DAMTP BioLunch
+  location: CAMBRIDGE, GB
+  date: '2025-05-01'
+- title: Accurate Diffusion Estimation From Simulation
+  note: Plenary Speaker
+  event: Digital Chemistry Festival
+  location: BRISTOL, GB
+  date: '2025-04-16'
+- title: 'Accurate Diffusion Estimation From Simulation: Can We Improve QENS Analysis?'
+  event: ISIS Research Seminar
+  location: HARWELL, GB
+  date: '2025-02-20'
+- title: Accurate Diffusion Estimation From Simulation
+  event: Bragg Exchange 2025
+  location: LEEDS, GB
+  date: '2025-01-19'
+- title: Accurate Diffusion Estimation From Simulation and Propagation to Temperature Dependent Modelling
+  event: University of Warwick Computational Chemistry Seminar
+  location: WARWICK, GB
+  date: '2024-11-27'
+- title: A Short History of Trying To Make Computational Research More Reproducible
+  event: Reproducibility By Design Workshop
+  location: BRISTOL, GB
+  date: '2024-06-26'
+- title: Accurate Diffusion Estimation From Simulation and Propagation to Temperature Dependent Modelling
+  event: University of Birmingham Research Seminar
+  location: BIRMINGHAM, GB
+  date: '2024-06-05'
+- title: 'How To Care About Data in Neutron Scattering: A Biased Perspective'
+  note: B.T.M. Willis Prize Lecture
+  event: UK Neutron and Muon Science User Meeting 2024
+  location: WARWICK, GB
+  date: '2024-04-11'
+- title: 'Introduction to Reflectometry: With a Focus on Analysis'
+  event: French-Swedish Academy for Scattering Experiments and Modelling for Life Science
+  location: LUND, SE
+  date: '2024-03-12'
+- title: Developing and sharing an undergraduate chemistry course for Python
+  note: Keynote Speaker
+  event: 2022 RACI National Congress, Physical and Computational Chemistry Education Symposium
+  location: HYBRID (BRISBANE, AU)
+  date: '2022-07-05'
+- title: Reflectometry and data science
+  url: https://youtu.be/PHBLK_3sfi8
+  event: '#theLightStuff Webinars'
+  location: ONLINE
+  date: '2020-04-03'
+- title: Surfactants and Molecular Dynamics
+  event: CCP-SAS Joint Meeting, Cardiff University
+  location: CARDIFF, GB
+  date: '2017-06-19'
+- title: Putting computers to work for large experiments
+  note: Best Talk Award
+  event: Faculty of Science Graduate School Research Afternoon, Bath University
+  location: BATH, GB
+  date: '2017-06-12'
+- title: SAS, Sims and Soft Matter Self-Assembly
+  event: CCP-SAS Joint Meeting, NIST
+  location: GAITHERSBURG, US
+  date: '2016-05-23'
+contributed:
+- title: 'Lost in Translation: Simulation-Informed Bayesian Inference for Quasi-Elastic Neutron Scattering'
+  event: UK Neutron and Muon Science User Meeting 2026
+  location: WARWICK, GB
+  date: '2026-04-14'
+- title: Accurate Diffusion Estimation From Simulation and Propagation to Temperature Dependent Modelling
+  event: Workshop on Synergies Between Mathematics, Data Science, and Molecular Simulations in Materials Science
+  location: BIRMINGHAM, GB
+  date: '2024-07-03'
+- title: A perspective on probabilistic chemical models to complement quantum algorithms
+  event: 'Scientific Applications of Quantum Computing: Materials, Chemistry and Biology'
+  location: LONDON, GB
+  date: '2023-09-22'
+- title: 'PaN-Training e-Learning: education and training for scientists and students'
+  event: NOBUGS (New Opportunities for Better User Group Software) 2022
+  location: HYBRID (VILLIGEN, CH)
+  date: '2022-09-21'
+- title: Using Bayesian inference as a tool to more completely understand neutron reflectometry
+  event: International Conference on Neutron Scattering 2022
+  location: BUENOS AIRES, AR
+  date: '2022-08-22'
+- title: Automating reflectometry reduction and analysis at Diamond Light Source
+  event: M4 COLLOIDS
+  location: BATH, GB
+  date: '2019-07-12'
+- title: Bayesian determination of the effect of a deep eutectic solvent on the structure of lipid monolayers
+  event: BAYES@LUND 2019
+  location: LUND, SE
+  date: '2019-05-07'
+- title: Comparing coarse-grained simulation-derived and traditional analysis method for monolayer reflectometry
+  event: Trends and Perspectives in Neutron Instrumentation
+  location: TUTZING, DE
+  date: '2018-10-30'
+- title: Using high-performance computing and molecular dynamics to rationalise micelle structure from small-angle scattering
+  event: SAS2018
+  location: TRAVERSE CITY, US
+  date: '2018-10-12'
+- title: 'pylj: an open-source Python library for teaching the interaction between molecular simulation and scattering'
+  note: Best Student Lecture Prize
+  event: SAS2018
+  location: TRAVERSE CITY, US
+  date: '2018-10-09'
+- title: 'Introducing programming to undergraduate chemists: and the tools we''ve developed to help them'
+  event: PYCON GB
+  location: CARDIFF, GB
+  date: '2018-09-16'
+- title: 'Introducing programming to undergraduate chemists: and the tools we''ve developed to help them'
+  event: VICEPHEC18
+  location: SHEFFIELD, GB
+  date: '2018-08-23'
+- title: Using markov chain monte-carlo to estimate uncertainties in x-ray reflectometry modelling
+  event: University of Bath Bolland Symposium
+  location: BATH, GB
+  date: '2018-06-14'
+- title: 'Probabilistic analysis of reflectometry data: Phospholipids at the DES-air interface'
+  event: 'Neutrons and Global Challenges II: Health and Healthcare'
+  location: LONDON, GB
+  date: '2018-02-09'
+- title: 'Simulations to understand reflectivity: How coarse can we go?'
+  event: CCP5 AGM
+  location: GLASGOW, GB
+  date: '2017-09-12'
+- title: 'Simulations to understand reflectivity: How coarse can we go?'
+  event: Faraday Joint Interest Group Conference
+  location: WARWICK, GB
+  date: '2017-04-13'
+- title: 'Coarse graining and reflectivity: a love story?'
+  event: CompChem Seminar, University of Bath
+  location: BATH, GB
+  date: '2017-03-23'
+- title: 'Reflectivity: from simulation to experiment'
+  event: International Soft Matter Workshop
+  location: HELFORD, GB
+  date: '2017-02-28'
+- title: Smart analysis of soft matter
+  event: Bombannes Summer School
+  location: BOMBANNES, FR
+  date: '2016-06-23'
